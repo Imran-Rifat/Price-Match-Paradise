@@ -72,7 +72,7 @@
     copyButton.hidden = false;
     copyButton.addEventListener('click', async function () {
       try {
-        await navigator.clipboard.writeText('imran@pricematchparadise.com');
+        await navigator.clipboard.writeText('pricecheckorcompare@gmail.com');
         copyStatus.textContent = 'Email address copied.';
       } catch (error) {
         copyStatus.textContent = 'Please select and copy the address above.';

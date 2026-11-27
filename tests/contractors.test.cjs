@@ -11,7 +11,7 @@ const vm = require('node:vm');
 const root = path.resolve(__dirname, '..');
 const html = fs.readFileSync(path.join(root, 'contractors.html'), 'utf8');
 const source = fs.readFileSync(path.join(root, 'contractors.js'), 'utf8');
-const email = 'imran@pricematchparadise.com';
+const email = 'pricecheckorcompare@gmail.com';
 const consentKey = 'pmp-ad-consent-v1';
 const adsId = 'AW-18175529367';
 
